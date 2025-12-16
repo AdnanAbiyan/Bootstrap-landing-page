@@ -1,0 +1,74 @@
+/* General e-commerce styles */
+:root{
+  --brand-1: #ff6b6b;
+  --brand-2: #ff8c42;
+  --muted: #6c757d;
+}
+/* Hero / banner */
+.hero-banner{
+  background-image: url('../img/pngtree-gathering-gardenfresh-vegetables-for-culinary-delights-concept-gardening-farmtotable-cooking-harvesting-image_16372779.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  border-radius: 12px;
+  padding: 3rem;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.18);
+}
+.hero-banner .lead{color: rgba(255,255,255,0.95);}
+.hero-cta .btn-primary{
+  background: linear-gradient(90deg,var(--brand-1),var(--brand-2));
+  border: none;
+}
+
+/* Product cards */
+.product-card{border: none; border-radius: 12px; overflow: hidden; transition: transform .18s ease, box-shadow .18s ease;}
+.product-card:hover{transform: translateY(-6px); box-shadow: 0 10px 30px rgba(0,0,0,0.12);}
+.product-card .card-body{padding: 1rem}
+.product-title{font-weight:600; margin-bottom: .25rem}
+.product-price{color: var(--brand-1); font-size: 1.05rem; font-weight:700}
+.product-meta{color:var(--muted); font-size: .9rem}
+.btn-add{border-radius: 8px}
+.badge-new{background: var(--brand-2); color:#fff}
+
+/* Grid spacing */
+.products-grid{margin-top: 1.5rem}
+
+/* Contact */
+.contact-card{border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.06)}
+
+/* Footer */
+.site-footer{background:#f8f9fa; padding:2.2rem 0; border-top: 1px solid #e9ecef}
+.site-footer a{color:var(--muted); text-decoration:none}
+.site-footer a:hover{color:#000}
+
+/* Responsive tweaks */
+@media (max-width: 575.98px){
+  .hero-banner{padding: 1.5rem}
+}
+
+/* Footer specifics */
+.site-footer h5{font-weight:700; margin-bottom:.75rem}
+.site-footer .footer-list li{margin-bottom:.45rem}
+.site-footer .footer-list a{color:var(--muted)}
+.site-footer .footer-list a:hover{color: #000}
+.site-footer .social-links a{color:var(--muted); text-decoration:none}
+.site-footer .social-links a:hover{color:var(--brand-1)}
+.site-footer .form-control{max-width:240px}
+.site-footer .btn-primary{background: linear-gradient(90deg,var(--brand-1),var(--brand-2)); border: none}
+.site-footer .text-muted{color:#6c757d}
+
+/* Product buttons improvements */
+.product-card .card-footer{padding: .75rem}
+.product-actions{display:flex;gap:.5rem}
+.product-actions .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.425rem .7rem;transition:transform .12s ease, box-shadow .12s ease; border-radius:8px}
+.product-actions .btn:hover{transform:translateY(-3px)}
+.btn-detail{background:#fff;border:1px solid #e6e6e6;color:#333}
+.btn-detail .btn-icon{color:var(--muted)}
+.btn-cart{background: linear-gradient(90deg,var(--brand-1),var(--brand-2)); border:none; color:#fff}
+.btn-cart .btn-icon{color:#fff}
+.btn-icon{font-size:1rem; line-height:1}
+
+@media (max-width: 575.98px){
+  .product-actions{flex-direction:column}
+  .product-actions .btn{width:100%}
+}

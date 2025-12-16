@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="assets/js/NavOnScroll.min.js"></script>
+</head>
+<body class="has-sticky-navbar">
+    <section id="menu">
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-dark sticky-top navbar-custom" id="demo1Navbar">
+                <div class="container">
+                    <a class="navbar-brand" href="#">Adnan's Shop</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link" href="#slider">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#produk">Features</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+                        </ul>
+                        <div class="d-flex">
+                            <a class="btn btn-outline-light btn-cta" href="#kontak">Hubungi</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+    </section>
+    <div class="container">
+        <!-- HERO -->
+        <section id="hero" class="my-4">
+            <div class="hero-banner d-flex align-items-center">
+                <div>
+                    <h1 class="display-5 fw-bold">Pilihan Produk Terbaik</h1>
+                    <p class="lead">Temukan produk berkualitas dengan harga kompetitif. Diskon spesial setiap minggu.</p>
+                    <div class="hero-cta mt-3">
+                        <a href="#produk" class="btn btn-primary btn-lg me-2">Belanja Sekarang</a>
+                        <a href="#kontak" class="btn btn-outline-light btn-lg">Hubungi Kami</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODUCTS / CATALOG -->
+        <section id="produk" class="products-grid">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h2 class="h4">Produk Unggulan</h2>
+                <small class="text-muted">Menampilkan 6 produk</small>
+            </div>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+                <!-- Product 1 -->
+                <div class="col">
+                    <div class="card product-card h-100">
+                        <img src="assets/img/1.jpg" class="card-img-top" alt="Product 1">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <div class="product-title">Produk A</div>
+                                    <div class="product-meta">Kategori • Stok tersedia</div>
+                                </div>
+                                <span class="badge badge-new">New</span>
+                            </div>
+                            <p class="mt-2 product-price">Rp 120.000</p>
+                            <p class="product-meta">Deskripsi singkat produk A yang menarik dan informatif.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <div class="product-actions">
+                                <button class="btn btn-detail btn-sm d-flex align-items-center"><span class="btn-icon">ℹ</span><span>Detail</span></button>
+                                <button class="btn btn-cart btn-sm d-flex align-items-center"><span class="btn-icon">🛒</span><span>Tambah Keranjang</span></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="col">
+                    <div class="card product-card h-100">
+                        <img src="assets/img/2.png" class="card-img-top" alt="Product 2">
+                        <div class="card-body">
+                            <div class="product-title">Produk B</div>
+                            <div class="product-price">Rp 85.000</div>
+                            <p class="product-meta">Ringkasan singkat tentang produk B.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <div class="product-actions">
+                                <button class="btn btn-detail btn-sm d-flex align-items-center"><span class="btn-icon">ℹ</span><span>Detail</span></button>
+                                <button class="btn btn-cart btn-sm d-flex align-items-center"><span class="btn-icon">🛒</span><span>Tambah Keranjang</span></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="col">
+                    <div class="card product-card h-100">
+                        <img src="assets/img/3.png" class="card-img-top" alt="Product 3">
+                        <div class="card-body">
+                            <div class="product-title">Produk C</div>
+                            <div class="product-price">Rp 199.000</div>
+                            <p class="product-meta">Ringkasan singkat tentang produk C.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <div class="product-actions">
+                                <button class="btn btn-detail btn-sm d-flex align-items-center"><span class="btn-icon">ℹ</span><span>Detail</span></button>
+                                <button class="btn btn-cart btn-sm d-flex align-items-center"><span class="btn-icon">🛒</span><span>Tambah Keranjang</span></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="col">
+                    <div class="card product-card h-100">
+                        <img src="assets/img/4.avif" class="card-img-top" alt="Product 4">
+                        <div class="card-body">
+                            <div class="product-title">Produk D</div>
+                            <div class="product-price">Rp 55.000</div>
+                            <p class="product-meta">Ringkasan singkat tentang produk D.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <div class="product-actions">
+                                <button class="btn btn-detail btn-sm d-flex align-items-center"><span class="btn-icon">ℹ</span><span>Detail</span></button>
+                                <button class="btn btn-cart btn-sm d-flex align-items-center"><span class="btn-icon">🛒</span><span>Tambah Keranjang</span></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="col">
+                    <div class="card product-card h-100">
+                        <img src="assets/img/5.webp" class="card-img-top" alt="Product 5">
+                        <div class="card-body">
+                            <div class="product-title">Produk E</div>
+                            <div class="product-price">Rp 75.000</div>
+                            <p class="product-meta">Ringkasan singkat tentang produk E.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <div class="product-actions">
+                                <button class="btn btn-detail btn-sm d-flex align-items-center"><span class="btn-icon">ℹ</span><span>Detail</span></button>
+                                <button class="btn btn-cart btn-sm d-flex align-items-center"><span class="btn-icon">🛒</span><span>Tambah Keranjang</span></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="col">
+                    <div class="card product-card h-100">
+                        <img src="assets/img/4.avif" class="card-img-top" alt="Product 6">
+                        <div class="card-body">
+                            <div class="product-title">Produk F</div>
+                            <div class="product-price">Rp 49.000</div>
+                            <p class="product-meta">Ringkasan singkat tentang produk F.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <div class="product-actions">
+                                <button class="btn btn-detail btn-sm d-flex align-items-center"><span class="btn-icon">ℹ</span><span>Detail</span></button>
+                                <button class="btn btn-cart btn-sm d-flex align-items-center"><span class="btn-icon">🛒</span><span>Tambah Keranjang</span></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="kontak" class="my-5">
+            <h2 class="h4 mb-3">Kontak & Lokasi</h2>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card contact-card p-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Hubungi Kami</h5>
+                            <form>
+                                <div class="mb-3">
+                                    <label class="form-label">Nama</label>
+                                    <input class="form-control" type="text" placeholder="Nama Anda">
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Email</label>
+                                    <input class="form-control" type="email" placeholder="name@example.com">
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Pesan</label>
+                                    <textarea class="form-control" rows="4" placeholder="Tulis pesan..."></textarea>
+                                </div>
+                                <button class="btn btn-primary">Kirim Pesan</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card contact-card p-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Lokasi Kami</h5>
+                            <div class="ratio ratio-16x9">
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3951.588546010526!2d112.62404777576864!3d-7.937967679061583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd629e6b8f41bcf%3A0x8b409da605dc7bd9!2sINSTITUT%20ASIA!5e0!3m2!1sid!2sid!4v1765787429385!5m2!1sid!2sid" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <section id="footer">
+        <footer class="site-footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <h5>About</h5>
+                        <p class="text-muted">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam quidem itaque recusandae nemo dicta voluptates dolores cumque pariatur! Eius vero maiores distinctio repellat dolores culpa aut voluptatem sint, aliquid officia.</p>
+                        <p><strong>Alamat:</strong><br/>Jl. Contoh No.1, Surabaya</p>
+                    </div>
+                    <div class="col-md-2 mb-3">
+                        <h5>Info</h5>
+                        <ul class="list-unstyled footer-list">
+                            <li><a href="#">Tentang Kami</a></li>
+                            <li><a href="#">Cara Belanja</a></li>
+                            <li><a href="#">Pengiriman</a></li>
+                            <li><a href="#">Syarat & Ketentuan</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <h5>Bantuan</h5>
+                        <ul class="list-unstyled footer-list">
+                            <li><a href="#">Kontak</a></li>
+                            <li><a href="#">Pengembalian</a></li>
+                            <li><a href="#">Pembayaran</a></li>
+                            <li><a href="#">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <h5>Newsletter</h5>
+                        <p class="text-muted">Dapatkan promo dan update produk terbaru.</p>
+                        <form class="d-flex" onsubmit="event.preventDefault(); alert('Terima kasih - fitur demo');">
+                            <input class="form-control me-2" type="email" placeholder="Email Anda" aria-label="Email">
+                            <button class="btn btn-primary" type="submit">Berlangganan</button>
+                        </form>
+                        <div class="mt-3 social-links">
+                            <a href="#" class="me-2">Instagram</a>
+                            <a href="#" class="me-2">Youtube</a>
+                            <a href="#">Facebook</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-4">
+                    <div class="col-12 text-center small text-muted">
+                        &copy; 2025 Adnan Abiyan — Semua hak dilindungi.
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </section>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/navonscroll.min.js"></script>
+    <script>
+    hide_on_scroll({
+        nav_id : 'demo1Navbar',
+        nav_offset           : 200,     // after how much y-scroll, nav should hide onscroll down
+        nav_position         : 'top',   // you want to see nav bar at 'top' or 'bottom', default 'top'
+        hide_onscroll_mobile : false,   // disables hide-onscroll for mobile, you can set it to true
+        mobile_width         : 576  
+    });
+  </script>
+</body>
+</html>
